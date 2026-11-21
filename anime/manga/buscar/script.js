@@ -351,7 +351,7 @@ const data = [
     name: "Golden Time",
     link: "https://inmanga.com/ver/manga/Golden-Time/55c1e529-ae1a-4b71-8808-b37a953bd370",
     image:
-      "https://pack-yak.intomanga.com/thumbnails/manga/Golden-Time/55c1e529-ae1a-4b71-8808-b37a953bd370",
+      "https://m.media-amazon.com/images/I/81S3aTtTfxL._AC_UF1000,1000_QL80_.jpg",
   },
   {
     name: "Gintama",

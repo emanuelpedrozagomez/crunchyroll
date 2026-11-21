@@ -20,6 +20,12 @@
     <title>Crunchyroll - Anime</title>
   </head>
   <body>
+    <!-- Pantalla de carga -->
+    <div id="loading-screen">
+      <div class="loader-content">
+        <div class="spinner"></div>
+      </div>
+    </div>
     <div class="container">
       <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
         <div class="container-fluid">
@@ -28321,6 +28327,15 @@
             behavior: "smooth",
           }); // Desplázate suavemente hacia el final de la página
         });
+      window.addEventListener("load", function () {
+        const loadingScreen = document.getElementById("loading-screen");
+
+        loadingScreen.classList.add("ocultar");
+
+        setTimeout(() => {
+          loadingScreen.style.display = "none";
+        }, 600);
+      });
     </script>
   </body>
   <script

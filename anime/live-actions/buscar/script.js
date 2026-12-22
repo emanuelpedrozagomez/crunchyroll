@@ -929,6 +929,12 @@ const data = [
     image:
       "https://media.themoviedb.org/t/p/w500_and_h282_face/n7WxU4aoLAvJtDelLz7ct3J6ty1.jpg",
   },
+  {
+    name: "Agito: Guerra Paranormal",
+    link: "https://www.youtube.com/watch?v=0uAj8daEIzU&pp=ygUIdG9rdXNhdG8%3D",
+    image:
+      "https://image.tmdb.org/t/p/original/tLbi3s5O9Do8tGSvelBfoXzEsu6.jpg",
+  },
 ];
 const searchInput = document.getElementById("searchInput");
 const resultsList = document.getElementById("results");

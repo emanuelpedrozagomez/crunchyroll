@@ -3283,13 +3283,13 @@ const data = [
   },
   {
     name: "Lupin III Parte IV",
-    link: "https://play.mercadolibre.com.ar/ver/lupin-the-3rd-parte-4/46fe284f9bb542f7bd88f0a6d04b5722?origin=mplay_search",
+    link: "https://youtube.com/playlist?list=PLhLIuhReJ4ceNVToX8hwD9uZMJz-sDIYY&si=8ZMbcxO98yL-SPrj",
     image:
       "https://media.themoviedb.org/t/p/w500_and_h282_face/sO76bV6PqiFhmNtbvo3s0yKM1l4.jpg",
   },
   {
     name: "Lupin III Parte V",
-    link: "https://play.mercadolibre.com.mx/ver/lupin-the-3rd-part-5/f272c10ff55d498f87052fb2f8f020a3?origin=mplay_search",
+    link: "https://tioanime.com/anime/lupin-iii-part-v",
     image:
       "https://media.themoviedb.org/t/p/w500_and_h282_face/firXV2WzUSh1vxlv3T0ATPQuxB6.jpg",
   },
